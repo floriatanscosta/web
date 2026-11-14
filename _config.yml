@@ -1,0 +1,13 @@
+# Configuração do Jekyll usada pelo GitHub Pages (projeto publicado em floriatan.com.br/web/).
+# O repositório é só legado: a publicação existe para manter no ar as imagens das assinaturas
+# de e-mail já enviadas (floriatan.com.br/web/components/gerador/…) e o redirecionamento de
+# /web/assinatura para /ferramentas/assinatura/.
+url: "https://floriatan.com.br"
+baseurl: "/web"
+title: "Floriatan Santos Costa"
+lang: "pt-BR"
+
+exclude:
+  - README.md
+  - LICENSE
+  - .gitignore
